@@ -42,7 +42,7 @@ I turn spatial data into decisions for disaster management, environmental monito
 
 ---
 
-## Featured Projects
+## Projects
 
 <details>
 <summary><b>Tamil Nadu Smart Mobility (Web GIS)</b></summary>
