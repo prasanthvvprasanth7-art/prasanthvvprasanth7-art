@@ -177,19 +177,6 @@ AHP-weighted analysis of terrain, drainage density, soil and precipitation in Hi
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=prasanthvvprasanth7-art&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthvvprasanth7-art&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
-<img src="https://streak-stats.demolab.com?user=prasanthvvprasanth7-art&theme=tokyonight&hide_border=true" alt="Streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthvvprasanth7-art&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 *Decoding the Earth, one spatial dataset at a time.*
