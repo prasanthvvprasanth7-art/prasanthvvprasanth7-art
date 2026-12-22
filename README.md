@@ -39,7 +39,6 @@ I turn spatial data into decisions for disaster management, environmental monito
 |---|---|
 | Susceptibility modelling | Cuddalore flood mapping with ML and decision support |
 | Site suitability | Random Forest solar farm Web GIS |
-| Cloud remote sensing | IIRS training in ML with GEE and Python |
 
 ---
 
